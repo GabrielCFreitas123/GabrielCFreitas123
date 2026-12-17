@@ -2,6 +2,8 @@
 
 **Sistemas de Informação · Suporte de TI · Desenvolvimento web**
 
+[Portfólio web e demonstração interativa](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)
+
 Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. No dia a dia, resolvo incidentes de hardware e software, configuro computadores e apoio testes em sistemas internos. Nos meus projetos web, gosto de transformar rotinas manuais em ferramentas simples de usar.
 
 ## Projeto em destaque: CotaLead
