@@ -12,6 +12,12 @@ Um CRM para vendedores de consórcio acompanharem cada contato do primeiro atend
 
 [Veja o estudo de caso do CotaLead →](COTALEAD.md)
 
+## ConectaDoação | Projeto extensionista
+
+Aplicação em Next.js e React para montar uma cesta de doações e encontrar pontos de entrega em São Paulo. O projeto em grupo inclui filtros por categoria, integração com o Google Maps e testes de comportamento.
+
+[Ver código e instruções](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao) · [Relatório técnico](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao/blob/main/RELATORIO-TECNICO.md)
+
 ## Ferramentas que uso
 
 **Desenvolvimento web:** React, TypeScript, JavaScript, HTML e CSS.  

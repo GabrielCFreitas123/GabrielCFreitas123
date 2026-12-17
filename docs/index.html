@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfólio de Gabriel Freitas: suporte de TI, desenvolvimento web e projetos de sistemas.">
+<title>Gabriel Freitas | Portfólio de TI</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7f5;--ink:#102521;--sub:#45645c;--green:#146653;--line:#cfdbd5;--card:#fff;--soft:#e0eee8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:var(--green);text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:3px solid #b66c25;outline-offset:3px}
+.wrap{max-width:76rem;margin:auto;padding:0 clamp(1.25rem,5vw,5rem)}header{border-bottom:1px solid var(--line)}header .wrap{min-height:4.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}header a{font-weight:680}main{padding:clamp(2.8rem,6vw,5rem) 0 3rem}
+.eyebrow{color:var(--green);font-size:.86rem;font-weight:750;letter-spacing:.07em;text-transform:uppercase}h1,h2,h3,p{margin:0 0 .75rem}h1{font-size:clamp(2.75rem,7vw,5.1rem);letter-spacing:-.066em;line-height:1.05}h2{font-size:clamp(1.8rem,4vw,2.55rem);letter-spacing:-.04em;line-height:1.15}h3{font-size:1.2rem;line-height:1.25}
+.intro{max-width:46rem;font-size:1.2rem;color:var(--sub);margin-bottom:2.1rem}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:0 0 3rem}
+article,.demo{border:1px solid var(--line);background:var(--card);border-radius:1rem;padding:clamp(1.15rem,3vw,1.65rem)}article p,.demo p{color:var(--sub)}.project-actions{display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:center;margin-top:1rem}.primary{padding:.62rem .86rem;border-radius:.55rem;background:var(--green);color:white;text-decoration:none;font-weight:700}
+.demo{scroll-margin-top:1rem}.label{font-weight:750;margin:1.2rem 0 .4rem}.category-list{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1rem}button{cursor:pointer;background:white;color:var(--ink);border:1px solid #aabdb5;border-radius:.55rem;padding:.58rem .85rem;font:inherit;font-weight:660}button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.location{background:var(--bg);border-radius:.7rem;padding:1rem;border:1px solid var(--line)}.location p{font-size:.95rem}.location div{display:flex;flex-wrap:wrap;gap:.55rem 1rem}.location a{font-size:.9rem;font-weight:700}.note{margin-top:1rem;font-size:.91rem}footer{padding:1rem 0 2rem;color:var(--sub)}@media(max-width:670px){.projects,.results{grid-template-columns:1fr}header .wrap{flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><strong>Gabriel Freitas</strong><a href="https://github.com/GabrielCFreitas123">Perfil no GitHub</a></div></header>
+<main><div class="wrap">
+<p class="eyebrow">Sistemas de Informação</p>
+<h1>Gabriel Freitas</h1>
+<p class="intro">Estudo no Mackenzie e faço estágio em TI na PRODAM. Trabalho com suporte, configuração de computadores e testes de sistemas, e desenvolvo projetos web que simplificam rotinas reais.</p>
+<div class="projects" aria-label="Projetos em destaque">
+<article><p class="eyebrow">Produto e sistemas</p><h3>CotaLead</h3><p>CRM para organizar contatos e retornos no consórcio. O estudo de caso mostra o fluxo de trabalho e explica por que a etapa da negociação é separada da data do próximo contato.</p><div class="project-actions"><a class="primary" href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/blob/main/COTALEAD.md">Ver estudo de caso</a></div></article>
+<article><p class="eyebrow">Desenvolvimento web</p><h3>ConectaDoação</h3><p>Projeto extensionista em grupo para encontrar pontos de doação em São Paulo. O repositório inclui a aplicação em Next.js, os testes e o relatório técnico.</p><div class="project-actions"><a class="primary" href="#demo">Testar a demo</a><a href="https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao">Ver o código original</a></div></article>
+</div>
+<section id="demo" class="demo" aria-labelledby="demo-title">
+<p class="eyebrow">Demonstração simplificada</p><h2 id="demo-title">Encontre um ponto de doação</h2>
+<p>Escolha uma categoria para testar o filtro de instituições. Esta demo é um recorte do projeto: não pede endereço, não recebe doações e não agenda entregas.</p>
+<div class="label" id="cat-label">O que você quer doar?</div><div class="category-list" role="group" aria-labelledby="cat-label">
+<button type="button" data-cat="roupas" aria-pressed="true">Roupas</button><button type="button" data-cat="alimentos" aria-pressed="false">Alimentos</button><button type="button" data-cat="livros" aria-pressed="false">Livros</button><button type="button" data-cat="brinquedos" aria-pressed="false">Brinquedos</button>
+</div><p id="resultado-status" role="status" aria-live="polite"></p><div class="results" id="resultados"></div>
+<noscript><p>Ative o JavaScript para usar o filtro. O código original está disponível no GitHub.</p></noscript>
+<p class="note">Os locais reproduzem exemplos do projeto. Confirme itens aceitos e horários na fonte oficial antes de sair.</p>
+</section>
+</div></main><footer><div class="wrap">Portfólio de Gabriel Freitas</div></footer>
+<script src="./demo.js" defer></script></body></html>
