@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+  <title id="title">EnvioPro</title>
+  <desc id="desc">Da planilha ao rascunho. Uma ilustração mostra uma planilha se transformando em uma mensagem revisada.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101933"/><stop offset="1" stop-color="#1c3d76"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#4e9cff" stop-opacity=".43"/><stop offset="1" stop-color="#4e9cff" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#a4caff" opacity=".24"/></pattern>
+    <clipPath id="frame"><rect width="1100" height="390" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="DejaVu Sans, Arial, sans-serif">
+    <rect width="1100" height="390" fill="url(#bg)"/>
+    <ellipse cx="918" cy="110" rx="410" ry="314" fill="url(#glow)"/>
+    <path d="M548 0H1100V390H548z" fill="url(#dots)" opacity=".69"/>
+    <path d="M56 58h953" stroke="#aec9f7" opacity=".23"/>
+    <rect x="56" y="79" width="270" height="32" rx="16" fill="#233b63" stroke="#4a6796"/>
+    <circle cx="75" cy="95" r="4" fill="#88e3ca"/>
+    <text x="88" y="100" fill="#e6f3ff" font-size="13" font-weight="bold" letter-spacing="1.3">WORKSPACE DE CAMPANHAS</text>
+    <text x="51" y="205" fill="#fff" font-size="88" font-weight="bold" letter-spacing="-4.5">Envio<tspan fill="#99c8ff">Pro</tspan></text>
+    <text x="58" y="250" fill="#d8e8ff" font-size="27" font-weight="bold" letter-spacing="-0.5">Da planilha ao rascunho.</text>
+    <text x="59" y="284" fill="#bad1ee" font-size="18">Importe, valide e revise antes de usar.</text>
+    <path d="M58 336h468" stroke="#a9ccf9" opacity=".35"/>
+    <text x="59" y="359" fill="#a9c9f9" font-size="13" font-weight="bold" letter-spacing="2">CSV / XLSX  ·  PERSONALIZAÇÃO  ·  PRÉVIA</text>
+
+    <g transform="translate(615 107) rotate(-8 90 94)">
+      <rect y="9" width="184" height="185" rx="16" fill="#0e1833" opacity=".42"/>
+      <rect width="184" height="185" rx="16" fill="#18315c" stroke="#6ea1e7"/>
+      <text x="18" y="38" fill="#d7e9ff" font-size="15" font-weight="bold">CONTATOS</text>
+      <rect x="17" y="54" width="148" height="111" rx="8" fill="#203e6e"/>
+      <path d="M66 55v110M17 83h148M17 111h148M17 139h148" stroke="#8bb7f6" opacity=".32"/>
+      <path d="M29 69h24m25 0h51m-100 29h23m26 0h58m-107 27h24m25 0h51m-100 27h24m25 0h52" stroke="#a5cef9" stroke-width="3" stroke-linecap="round"/>
+      <path d="m143 100 4 4 7-8m-11 31 4 4 7-8" stroke="#82e3c7" stroke-width="2" fill="none"/>
+    </g>
+    <g transform="translate(796 143) rotate(7 122 99)">
+      <rect y="11" width="240" height="185" rx="18" fill="#0e1833" opacity=".4"/>
+      <rect width="240" height="185" rx="18" fill="#f2f7ff"/>
+      <rect x="20" y="19" width="111" height="25" rx="12" fill="#d9eaff"/>
+      <text x="34" y="36" fill="#254881" font-size="12" font-weight="bold" letter-spacing="1">RASCUNHO</text>
+      <text x="21" y="85" fill="#152c52" font-size="18" font-weight="bold">Olá, {{nome}}!</text>
+      <path d="M23 106h189m-189 17h159m-159 17h177" stroke="#aac1e4" stroke-width="4" stroke-linecap="round"/>
+      <path d="M23 162h97" stroke="#478bee" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="208" cy="31" r="14" fill="#d6f2e8"/><path d="m202 31 4 4 8-9" fill="none" stroke="#267653" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

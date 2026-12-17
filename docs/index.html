@@ -13,6 +13,7 @@
 article,.demo{border:1px solid var(--line);background:var(--card);border-radius:1rem;padding:clamp(1.15rem,3vw,1.65rem)}article p,.demo p{color:var(--sub)}.project-actions{display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:center;margin-top:1rem}.primary{padding:.62rem .86rem;border-radius:.55rem;background:var(--green);color:white;text-decoration:none;font-weight:700}
 .demo{scroll-margin-top:1rem}.label{font-weight:750;margin:1.2rem 0 .4rem}.category-list{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1rem}button{cursor:pointer;background:white;color:var(--ink);border:1px solid #aabdb5;border-radius:.55rem;padding:.58rem .85rem;font:inherit;font-weight:660}button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
 .results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.location{background:var(--bg);border-radius:.7rem;padding:1rem;border:1px solid var(--line)}.location p{font-size:.95rem}.location div{display:flex;flex-wrap:wrap;gap:.55rem 1rem}.location a{font-size:.9rem;font-weight:700}.note{margin-top:1rem;font-size:.91rem}footer{padding:1rem 0 2rem;color:var(--sub)}@media(max-width:670px){.projects,.results{grid-template-columns:1fr}header .wrap{flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}}
+.envio-card{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:1.2rem;scroll-margin-top:1rem}.envio-card img{width:100%;height:auto;display:block;border-radius:.7rem}.envio-card .note{margin:0;color:var(--sub)}@media(max-width:670px){.envio-card{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -24,6 +25,15 @@ article,.demo{border:1px solid var(--line);background:var(--card);border-radius:
 <div class="projects" aria-label="Projetos em destaque">
 <article><p class="eyebrow">Produto e sistemas</p><h3>CotaLead</h3><p>CRM para organizar contatos e retornos no consórcio. O estudo de caso mostra o fluxo de trabalho e explica por que a etapa da negociação é separada da data do próximo contato.</p><div class="project-actions"><a class="primary" href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/blob/main/COTALEAD.md">Ver estudo de caso</a></div></article>
 <article><p class="eyebrow">Desenvolvimento web</p><h3>ConectaDoação</h3><p>Projeto extensionista em grupo para encontrar pontos de doação em São Paulo. O repositório inclui a aplicação em Next.js, os testes e o relatório técnico.</p><div class="project-actions"><a class="primary" href="#demo">Testar a demo</a><a href="https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao">Ver o código original</a></div></article>
+<article id="enviopro" class="envio-card">
+  <div>
+    <p class="eyebrow">Automação e desenvolvimento web</p>
+    <h3>EnvioPro</h3>
+    <p>Da planilha ao rascunho: organize contatos, filtre endereços repetidos ou inválidos e confira como a mensagem fica antes de usar.</p>
+    <div class="project-actions"><a class="primary" href="./enviopro/">Testar a demo do EnvioPro</a><span class="note">Contatos fictícios · sem envio</span></div>
+  </div>
+  <img src="./enviopro/capa.svg" width="1100" height="390" alt="Ilustração do EnvioPro: da planilha ao rascunho.">
+</article>
 </div>
 <section id="demo" class="demo" aria-labelledby="demo-title">
 <p class="eyebrow">Demonstração simplificada</p><h2 id="demo-title">Encontre um ponto de doação</h2>

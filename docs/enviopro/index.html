@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Demonstração do EnvioPro, projeto de Gabriel Freitas. Valide contatos fictícios e compare prévias de mensagem.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EnvioPro · Demo | Gabriel Freitas</title>
+<link rel="stylesheet" href="./demo.css">
+<script src="./demo.js" defer></script>
+</head>
+<body>
+<header class="top"><nav class="wrap" aria-label="Portfólio"><a href="../#enviopro">← Voltar ao portfólio</a><span>Projeto de Gabriel Freitas</span></nav></header>
+<main class="wrap">
+<section aria-labelledby="titulo" class="hero">
+  <p class="eyebrow">Estudo de caso · desenvolvimento web</p>
+  <h1 id="titulo">EnvioPro</h1>
+  <p class="lead">Da planilha à revisão de uma campanha, sem disparar um único e-mail.</p>
+  <img src="./capa.svg" alt="Ilustração do EnvioPro: uma planilha de contatos ao lado de um rascunho de mensagem." width="1100" height="390">
+  <p class="note"><strong>Demonstração independente.</strong> Usa só exemplos fixos. Não aceita arquivos ou dados reais, não salva contatos e não tem botão de envio.</p>
+</section>
+<section aria-labelledby="teste">
+  <h2 id="teste">Teste em três passos</h2>
+  <div class="flow">
+    <section class="card" aria-labelledby="carregar">
+      <p class="eyebrow">01 · Amostra</p><h3 id="carregar">Carregue a planilha</h3>
+      <p>Veja o que acontece com dois e-mails válidos, um repetido e um inválido.</p>
+      <button id="importar" class="primary" type="button" aria-controls="validacao revisao" disabled>Carregar planilha fictícia</button>
+      <noscript><p>Ative o JavaScript para experimentar os exemplos.</p></noscript>
+    </section>
+    <section class="card" aria-labelledby="conferir">
+      <p class="eyebrow">02 · Filtro</p><h3 id="conferir">Confira a validação</h3>
+      <p id="status" role="status">Aguardando a planilha fictícia.</p>
+      <div id="validacao" hidden>
+        <table><caption class="sr-only">Validação da planilha fictícia</caption>
+          <thead><tr><th scope="col">Contato</th><th scope="col">Status</th></tr></thead>
+          <tbody id="linhas"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="card" aria-labelledby="visualizar">
+      <p class="eyebrow">03 · Revisão</p><h3 id="visualizar">Compare as prévias</h3>
+      <p>O nome muda conforme o destinatário. Contatos descartados não entram na lista.</p>
+      <div id="revisao" hidden>
+        <label for="destinatario">Destinatário fictício</label>
+        <select id="destinatario"></select>
+        <p id="mensagem" class="message" role="status"></p>
+        <button id="reiniciar" type="button">Reiniciar demo</button>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="about" aria-labelledby="projeto">
+  <p class="eyebrow">O produto original</p><h2 id="projeto">O problema que o EnvioPro resolve</h2>
+  <p>Revisar uma lista de contatos à mão deixa passar erros e repetições. No app original, a pessoa importa CSV ou XLSX, confere os destinatários, prepara a mensagem e salva um rascunho para continuar depois.</p>
+  <p><strong>Por dentro:</strong> React e TypeScript na interface, ExcelJS para ler planilhas e Drizzle com Cloudflare D1 para os rascunhos. O código do aplicativo é privado. Esta demo é separada e não usa o banco do app.</p>
+  <p><strong>Nota sobre a prévia:</strong> nesta demo você pode comparar duas pessoas de exemplo. No app original, navegar entre prévias é um próximo passo, não uma função já lançada.</p>
+  <h3>Próximos passos do app</h3>
+  <p>As prioridades propostas são comparar prévias de vários destinatários no editor e indicar, por contato, o motivo do descarte na importação.</p>
+</section>
+</main>
+<footer class="wrap"><a href="../#enviopro">← Ver os outros projetos de Gabriel</a></footer>
+</body></html>

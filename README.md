@@ -20,6 +20,12 @@ Aplicação em Next.js e React para montar uma cesta de doações e encontrar po
 
 [Ver código e instruções](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao) · [Relatório técnico](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao/blob/main/RELATORIO-TECNICO.md)
 
+## EnvioPro | Da planilha ao rascunho
+
+Aplicação em React e TypeScript para importar contatos, apontar erros e preparar rascunhos de campanha. Na demonstração, você testa a validação e compara mensagens com contatos fictícios. Não há envio, upload de arquivos nem acesso ao código privado do app.
+
+[Experimentar a demonstração do EnvioPro →](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
+
 ## Ferramentas que uso
 
 **Desenvolvimento web:** React, TypeScript, JavaScript, HTML e CSS.  
