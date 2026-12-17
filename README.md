@@ -1,8 +1,8 @@
 # Gabriel Freitas
 
-**Sistemas de Informação · Análise de dados e de sistemas**
+**Sistemas de Informação · Suporte de TI · Desenvolvimento web**
 
-Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. Organizo dados operacionais em planilhas e sistemas internos, apoio testes de software e resolvo incidentes de suporte.
+Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. No dia a dia, resolvo incidentes de hardware e software, configuro computadores e apoio testes em sistemas internos. Nos meus projetos web, gosto de transformar rotinas manuais em ferramentas simples de usar.
 
 ## Projeto em destaque: CotaLead
 
@@ -14,7 +14,7 @@ Um CRM para vendedores de consórcio acompanharem cada contato do primeiro atend
 
 ## Ferramentas que uso
 
-**Dados:** SQL, Excel e Python.  
-**Desenvolvimento web:** React, TypeScript, JavaScript, HTML e CSS.
+**Desenvolvimento web:** React, TypeScript, JavaScript, HTML e CSS.  
+**Dados e automação:** SQL, Excel e Python.
 
-Concluí um curso de Banco de Dados e SQL de **58,5 horas**. Busco oportunidades de estágio em **análise de dados, requisitos e sistemas**.
+Concluí um curso de Banco de Dados e SQL de **58,5 horas**. Busco oportunidades de estágio em **TI, análise de sistemas e desenvolvimento**.
