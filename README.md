@@ -1,33 +1,15 @@
 # Gabriel Freitas
 
-**Sistemas de Informação · Desenvolvimento, análise de sistemas e automação**
+**Sistemas de Informação no Mackenzie · Estágio de TI na PRODAM**
 
-Estudo no Mackenzie e faço estágio de TI na PRODAM, onde atuo com suporte técnico, organização de dados operacionais e testes de sistemas. Busco um estágio em que eu possa aplicar essa experiência e explorar desenvolvimento, análise de sistemas e automação.
+No estágio, atuo com suporte e testes de sistemas. Nos meus projetos, gosto de transformar rotinas manuais em ferramentas que dá pra testar. Busco estágio em desenvolvimento, análise de sistemas ou automação.
 
-[**Ver o EnvioPro em 60 segundos**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Testar o filtro do Lagarta](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo) · [Abrir o portfólio completo](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)
+<img src="assets/github-stack.svg" width="410" alt="Tecnologias que uso: React, JavaScript, TypeScript, Python, SQL e Git">
 
-## EnvioPro · Da campanha ao próximo retorno
+### Projetos em destaque
 
-**O problema:** um vendedor de consórcios queria preparar campanhas a partir de uma planilha sem repetir contatos nem perder quem respondeu.
+**[EnvioPro](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)** · Uma resposta vira tarefa de retorno. Um descadastro bloqueia a próxima campanha. Piloto local em Python e SQLite, com dados fictícios e sem envio real. [Ver demo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
 
-**Minha parte:** iniciei o projeto individual e trabalhei na importação e revisão de contatos. A versão de portfólio separa a demo de navegador de um piloto que usa Python e SQLite para guardar decisões e histórico.
+**[Lagarta · ConectaDoação](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao)** · Filtro de pontos de doação em São Paulo. Entrega individual de extensão em desenvolvimento web. [Testar filtro](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo)
 
-**A prova:** numa campanha fictícia, a resposta da Ana entra na fila e o descadastro da Bia bloqueia a próxima campanha. No piloto local, o retorno permanece após recarregar e reiniciar o servidor. O código inclui **9 testes automatizados**. Não há envio real e o aplicativo original não está publicado.
-
-[**Testar a demo**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Ler o código e rodar o piloto](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)
-
-![Capa do EnvioPro: da planilha ao próximo retorno](docs/enviopro/capa.svg)
-
-## Lagarta · ConectaDoação
-
-**O problema:** encontrar onde doar roupas, alimentos, livros ou brinquedos em São Paulo sem precisar procurar em vários lugares.
-
-**Minha parte:** fiz a entrega individual do projeto extensionista. A versão pública em Next.js e React tem filtros por categoria, cesta de itens e links de rota.
-
-**A prova:** a demo permite filtrar os pontos por tipo de doação. No código, há testes para a cesta persistida e para o caso em que a busca de endereço falha: a pessoa ainda pode escolher o destino manualmente.
-
-[**Testar o filtro de doações**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo) · [Código e instruções](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao) · [Relatório técnico](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao/blob/main/RELATORIO-TECNICO.md)
-
-## Ferramentas
-
-React, TypeScript, JavaScript, HTML, CSS, Python, SQL, SQLite e Excel. Curso de Banco de Dados e SQL de **58,5 horas** concluído.
+[**Abrir portfólio completo ↗**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)

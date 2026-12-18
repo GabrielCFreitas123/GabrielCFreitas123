@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 62" width="410" height="62" role="img" aria-labelledby="title">
+  <title id="title">React, JavaScript, TypeScript, Python, SQL e Git</title>
+  <g font-family="system-ui,Segoe UI,sans-serif" text-anchor="middle">
+    <g transform="translate(1 1)">
+      <rect width="60" height="60" rx="12" fill="#10232f" stroke="#326173"/>
+      <g fill="none" stroke="#69dbf8" stroke-width="1.45">
+        <ellipse cx="30" cy="23" rx="15" ry="5.4"/>
+        <ellipse cx="30" cy="23" rx="15" ry="5.4" transform="rotate(60 30 23)"/>
+        <ellipse cx="30" cy="23" rx="15" ry="5.4" transform="rotate(120 30 23)"/>
+      </g>
+      <circle cx="30" cy="23" r="2.3" fill="#69dbf8"/>
+      <text x="30" y="49" font-size="10" font-weight="700" fill="#d8f7ff">React</text>
+    </g>
+    <g transform="translate(70 1)">
+      <rect width="60" height="60" rx="12" fill="#ffdb55" stroke="#9a780a"/>
+      <text x="30" y="33" font-size="26" font-weight="800" fill="#2b2104">JS</text>
+      <text x="30" y="49" font-size="9.5" font-weight="700" fill="#2b2104">JavaScript</text>
+    </g>
+    <g transform="translate(139 1)">
+      <rect width="60" height="60" rx="12" fill="#155794" stroke="#377dbc"/>
+      <text x="30" y="33" font-size="26" font-weight="800" fill="#f4faff">TS</text>
+      <text x="30" y="49" font-size="9.1" font-weight="700" fill="#f4faff">TypeScript</text>
+    </g>
+    <g transform="translate(208 1)">
+      <rect width="60" height="60" rx="12" fill="#20374d" stroke="#526c84"/>
+      <text x="30" y="33" font-size="26" font-weight="800" fill="#ffe077">Py</text>
+      <text x="30" y="49" font-size="10" font-weight="700" fill="#f4faff">Python</text>
+    </g>
+    <g transform="translate(277 1)">
+      <rect width="60" height="60" rx="12" fill="#194436" stroke="#3f7563"/>
+      <g stroke="#b5f5d5" fill="none" stroke-width="1.7">
+        <ellipse cx="30" cy="15" rx="10" ry="4"/>
+        <path d="M20 15v15c0 5 20 5 20 0V15M20 22c0 5 20 5 20 0"/>
+      </g>
+      <text x="30" y="49" font-size="10" font-weight="700" fill="#e3f8ec">SQL</text>
+    </g>
+    <g transform="translate(346 1)">
+      <rect width="60" height="60" rx="12" fill="#883529" stroke="#b56355"/>
+      <path d="M23 13v19m0-9h6a7 7 0 0 0 7-7v-1" fill="none" stroke="#ffe7e1" stroke-width="2"/>
+      <g fill="#ffe7e1"><circle cx="23" cy="12" r="3.3"/><circle cx="23" cy="33" r="3.3"/><circle cx="36" cy="14" r="3.3"/></g>
+      <text x="30" y="49" font-size="10" font-weight="700" fill="#fff5ef">Git</text>
+    </g>
+  </g>
+</svg>
