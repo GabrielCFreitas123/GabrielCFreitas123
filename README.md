@@ -4,7 +4,7 @@
 
 No estágio, atuo com suporte e testes de sistemas. Nos meus projetos, gosto de transformar rotinas manuais em ferramentas que dá pra testar. Busco estágio em desenvolvimento, análise de sistemas ou automação.
 
-<img src="assets/github-stack.svg" width="410" alt="Tecnologias que uso: React, JavaScript, TypeScript, Python, SQL e Git">
+<img src="assets/github-stack.svg" width="479" alt="Tecnologias que uso: React, JavaScript, TypeScript, Python, SQL, MySQL e Git">
 
 ### Projetos em destaque
 
