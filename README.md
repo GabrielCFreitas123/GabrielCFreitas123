@@ -4,6 +4,8 @@
 
 No estágio, atuo com suporte e testes de sistemas. Nos meus projetos, gosto de transformar rotinas manuais em ferramentas que dá pra testar. Busco estágio em desenvolvimento, análise de sistemas ou automação.
 
+[LinkedIn](https://br.linkedin.com/in/gabriel-campos-de-freitas-a34119390)
+
 <img src="assets/tecnologias.svg" width="391" height="39" alt="React, JavaScript, TypeScript, HTML, CSS, Python, MySQL, pgAdmin e Git">
 
 ### Projetos em destaque
