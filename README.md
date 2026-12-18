@@ -1,34 +1,30 @@
 # Gabriel Freitas
 
-**Sistemas de Informação · Suporte de TI · Desenvolvimento web**
+**Sistemas de Informação · Desenvolvimento web · Automação**
 
-[Portfólio web e demonstração interativa](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)
+Estudo Sistemas de Informação no Mackenzie e faço estágio de TI na PRODAM, onde apoio usuários, organizo dados operacionais e testo sistemas internos. Gosto de entender como as pessoas trabalham e transformar rotinas manuais em ferramentas simples de usar. Busco um estágio para explorar desenvolvimento, análise de sistemas e automação.
 
-Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. No dia a dia, resolvo incidentes de hardware e software, configuro computadores e apoio testes em sistemas internos. Nos meus projetos web, gosto de transformar rotinas manuais em ferramentas simples de usar.
+[Abrir o portfólio](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)
 
-## Projeto em destaque: CotaLead
+## 01 · EnvioPro | Contatos, campanhas e retornos
 
-![Fluxo ilustrativo do CotaLead, com dados fictícios.](assets/cotalead-fluxo.png)
+![Capa do EnvioPro: da planilha ao rascunho](docs/enviopro/capa.svg)
 
-Um CRM para vendedores de consórcio acompanharem cada contato do primeiro atendimento ao próximo retorno. O CotaLead reúne importação de leads por CSV, funil de atendimento e acompanhamento de pendências. Em uma rodada de verificação, **23 testes automatizados passaram**.
+- **Problema:** um amigo que trabalha com consórcios queria preparar campanhas sem revisar cada contato manualmente nem perder o próximo retorno.
+- **Minha parte:** comecei o EnvioPro como projeto individual. Desenvolvi a importação e a revisão de contatos na interface React/TypeScript. No protótipo Python/SQLite, trabalhei com o histórico de contatos e retornos.
+- **Prova:** na demo, uma lista fictícia tem dois contatos válidos, um repetido e um inválido. O filtro evita que as duas últimas linhas entrem na prévia. A demo não faz envios; o código do aplicativo continua privado.
 
-[Veja o estudo de caso do CotaLead →](COTALEAD.md)
+[**Testar a demo e ver o fluxo →**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
 
-## ConectaDoação | Projeto extensionista
+## 02 · Lagarta | ConectaDoação
 
-Aplicação em Next.js e React para montar uma cesta de doações e encontrar pontos de entrega em São Paulo. O projeto em grupo inclui filtros por categoria, integração com o Google Maps e testes de comportamento.
+- **Problema:** nem sempre está claro onde doar roupas, alimentos, livros ou brinquedos em São Paulo.
+- **Minha parte:** na entrega individual do projeto extensionista, fiz uma aplicação web com filtros por categoria e links para localizar pontos de doação.
+- **Prova:** a demo pública deixa você testar o filtro. O repositório mostra a aplicação em Next.js/React, os testes e o relatório técnico.
 
-[Ver código e instruções](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao) · [Relatório técnico](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao/blob/main/RELATORIO-TECNICO.md)
+[**Testar o filtro →**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo) · [Código e instruções](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao) · [Relatório técnico](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao/blob/main/RELATORIO-TECNICO.md)
 
-## EnvioPro | Da planilha ao rascunho
+## Ferramentas
 
-Aplicação em React e TypeScript para importar contatos, apontar erros e preparar rascunhos de campanha. Na demonstração, você testa a validação e compara mensagens com contatos fictícios. Não há envio, upload de arquivos nem acesso ao código privado do app.
-
-[Experimentar a demonstração do EnvioPro →](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
-
-## Ferramentas que uso
-
-**Desenvolvimento web:** React, TypeScript, JavaScript, HTML e CSS.  
-**Dados e automação:** SQL, Excel e Python.
-
-Concluí um curso de Banco de Dados e SQL de **58,5 horas**. Busco oportunidades de estágio em **TI, análise de sistemas e desenvolvimento**.
+**Web:** React, TypeScript, JavaScript, HTML e CSS.
+**Automação e dados:** Python, SQL, SQLite e Excel. Curso de Banco de Dados e SQL de **58,5 horas** concluído.

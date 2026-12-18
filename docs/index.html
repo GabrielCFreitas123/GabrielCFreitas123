@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfólio de Gabriel Freitas: suporte de TI, desenvolvimento web e projetos de sistemas.">
+<meta name="description" content="Portfólio de Gabriel Freitas: Sistemas de Informação, desenvolvimento web e automação.">
 <title>Gabriel Freitas | Portfólio de TI</title>
 <style>
 :root{color-scheme:light;--bg:#f4f7f5;--ink:#102521;--sub:#45645c;--green:#146653;--line:#cfdbd5;--card:#fff;--soft:#e0eee8}
@@ -21,18 +21,30 @@ article,.demo{border:1px solid var(--line);background:var(--card);border-radius:
 <main><div class="wrap">
 <p class="eyebrow">Sistemas de Informação</p>
 <h1>Gabriel Freitas</h1>
-<p class="intro">Estudo no Mackenzie e faço estágio em TI na PRODAM. Trabalho com suporte, configuração de computadores e testes de sistemas, e desenvolvo projetos web que simplificam rotinas reais.</p>
+<p class="intro">Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. Transformo rotinas manuais em projetos web e busco um estágio para explorar desenvolvimento, análise de sistemas e automação.</p>
 <div class="projects" aria-label="Projetos em destaque">
-<article><p class="eyebrow">Produto e sistemas</p><h3>CotaLead</h3><p>CRM para organizar contatos e retornos no consórcio. O estudo de caso mostra o fluxo de trabalho e explica por que a etapa da negociação é separada da data do próximo contato.</p><div class="project-actions"><a class="primary" href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/blob/main/COTALEAD.md">Ver estudo de caso</a></div></article>
-<article><p class="eyebrow">Desenvolvimento web</p><h3>ConectaDoação</h3><p>Projeto extensionista em grupo para encontrar pontos de doação em São Paulo. O repositório inclui a aplicação em Next.js, os testes e o relatório técnico.</p><div class="project-actions"><a class="primary" href="#demo">Testar a demo</a><a href="https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao">Ver o código original</a></div></article>
 <article id="enviopro" class="envio-card">
   <div>
-    <p class="eyebrow">Automação e desenvolvimento web</p>
-    <h3>EnvioPro</h3>
-    <p>Da planilha ao rascunho: organize contatos, filtre endereços repetidos ou inválidos e confira como a mensagem fica antes de usar.</p>
-    <div class="project-actions"><a class="primary" href="./enviopro/">Testar a demo do EnvioPro</a><span class="note">Contatos fictícios · sem envio</span></div>
+    <p class="eyebrow">01 · Projeto em destaque</p>
+    <h2>EnvioPro</h2>
+    <p><strong>Problema:</strong> preparar campanhas a partir de planilhas sem repetir contatos nem perder retornos.</p>
+    <p><strong>Minha parte:</strong> criei a ferramenta a partir de uma conversa com um vendedor de consórcios. A interface revisa a lista; o protótipo em Python e SQLite organiza o histórico de contatos e retornos.</p>
+    <p><strong>Prova:</strong> a demo separa contatos válidos, repetidos e inválidos e mostra a mensagem de dois destinatários fictícios.</p>
+    <div class="project-actions"><a class="primary" href="./enviopro/">Testar a demo do EnvioPro</a><span class="note">Dados fictícios · sem envio</span></div>
   </div>
   <img src="./enviopro/capa.svg" width="1100" height="390" alt="Ilustração do EnvioPro: da planilha ao rascunho.">
+</article>
+<article class="envio-card" aria-labelledby="lagarta-title">
+  <div>
+    <p class="eyebrow">02 · Projeto extensionista</p>
+    <h2 id="lagarta-title">Lagarta <span class="note">· ConectaDoação</span></h2>
+    <p><strong>Problema:</strong> encontrar onde entregar roupas, alimentos, livros e brinquedos em São Paulo.</p>
+    <p><strong>Minha parte:</strong> fiz a entrega individual em Next.js e React, com filtros e links para localizar pontos de doação.</p>
+  </div>
+  <div>
+    <p><strong>Prova:</strong> teste o filtro por categoria aqui mesmo ou abra o repositório para ver a aplicação e os testes.</p>
+    <div class="project-actions"><a class="primary" href="#demo">Testar o filtro de doações</a><a href="https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao">Ver código no GitHub</a></div>
+  </div>
 </article>
 </div>
 <section id="demo" class="demo" aria-labelledby="demo-title">

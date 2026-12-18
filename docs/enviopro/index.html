@@ -51,13 +51,21 @@
   </div>
 </section>
 <section class="about" aria-labelledby="projeto">
-  <p class="eyebrow">O produto original</p><h2 id="projeto">O problema que o EnvioPro resolve</h2>
-  <p>Revisar uma lista de contatos à mão deixa passar erros e repetições. No app original, a pessoa importa CSV ou XLSX, confere os destinatários, prepara a mensagem e salva um rascunho para continuar depois.</p>
-  <p><strong>Por dentro:</strong> React e TypeScript na interface, ExcelJS para ler planilhas e Drizzle com Cloudflare D1 para os rascunhos. O código do aplicativo é privado. Esta demo é separada e não usa o banco do app.</p>
-  <p><strong>Nota sobre a prévia:</strong> nesta demo você pode comparar duas pessoas de exemplo. No app original, navegar entre prévias é um próximo passo, não uma função já lançada.</p>
-  <h3>Próximos passos do app</h3>
-  <p>As prioridades propostas são comparar prévias de vários destinatários no editor e indicar, por contato, o motivo do descarte na importação.</p>
+  <p class="eyebrow">Por trás do projeto</p><h2 id="projeto">Da lista ao próximo retorno</h2>
+  <p>O EnvioPro nasceu quando um amigo que vende consórcios contou que precisava preparar campanhas por e-mail sem revisar a lista toda à mão. Desenvolvi o projeto para validar os contatos antes de montar a campanha e acompanhar quem precisa de retorno depois da conversa.</p>
+  <h3>Como as peças se encaixam</h3>
+  <ol>
+    <li><strong>Planilha → revisão:</strong> React e TypeScript apresentam os contatos e a prévia por destinatário. O app web usa ExcelJS para ler arquivos e Drizzle com Cloudflare D1 para rascunhos.</li>
+    <li><strong>Histórico → retorno:</strong> o protótipo em Python e SQLite importa contatos e registra campanhas e retornos. A etapa da negociação é separada da data de retorno: duas pessoas na mesma etapa podem precisar de atenção em dias diferentes.</li>
+    <li><strong>Campanha → resposta → fila:</strong> a integração completa é o próximo passo. A simulação usa dados fictícios; o protótipo e o app web não compartilham o mesmo banco.</li>
+  </ol>
+  <h3>Roadmap</h3>
+  <ul>
+    <li><strong>Entregue:</strong> demo pública com validação e comparação de prévias, sem envio de e-mails.</li>
+    <li><strong>Em desenvolvimento:</strong> conectar respostas simuladas à fila de retornos. A importação e a fila já têm protótipos testados separadamente.</li>
+    <li><strong>Proposto:</strong> validar um piloto de envio com contatos autorizados e opção de descadastro.</li>
+  </ul>
 </section>
 </main>
-<footer class="wrap"><a href="../#enviopro">← Ver os outros projetos de Gabriel</a></footer>
+<footer class="wrap"><a href="../#enviopro">← Voltar aos projetos de Gabriel</a></footer>
 </body></html>
