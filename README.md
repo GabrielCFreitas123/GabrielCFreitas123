@@ -14,7 +14,7 @@ Estudo no Mackenzie e faço estágio de TI na PRODAM, onde atuo com suporte téc
 
 **A prova:** numa campanha fictícia, a resposta da Ana entra na fila e o descadastro da Bia bloqueia a próxima campanha. No piloto local, o retorno permanece após recarregar e reiniciar o servidor. O código inclui **9 testes automatizados**. Não há envio real e o aplicativo original não está publicado.
 
-[**Testar a demo**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Ler o código e rodar o piloto](exemplos/enviopro/)
+[**Testar a demo**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Ler o código e rodar o piloto](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)
 
 ![Capa do EnvioPro: da planilha ao próximo retorno](docs/enviopro/capa.svg)
 

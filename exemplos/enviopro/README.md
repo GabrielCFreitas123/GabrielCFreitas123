@@ -1,5 +1,7 @@
 # EnvioPro · Piloto local
 
+> Esta é uma cópia de referência. O [repositório principal do piloto](https://github.com/GabrielCFreitas123/EnvioPro-Piloto) tem o código público e as instruções atualizadas. O aplicativo original continua privado.
+
 Um amigo que vende consórcios queria preparar campanhas sem revisar toda a planilha à mão. Comecei o EnvioPro para resolver também o que vem depois da campanha: **identificar quem respondeu e ainda precisa de retorno**.
 
 [Experimentar o exemplo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Ver as regras do piloto](pilot/service.py) · [Ver os testes](pilot/test_pilot.py)
