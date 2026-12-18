@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Demonstração do EnvioPro, projeto de Gabriel Freitas. Valide contatos fictícios e compare prévias de mensagem.">
+<meta name="description" content="Demonstração do EnvioPro, projeto de Gabriel Freitas. Revise uma lista fictícia, simule respostas e veja quem precisa de retorno.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>EnvioPro · Demo | Gabriel Freitas</title>
 <link rel="stylesheet" href="./demo.css">
@@ -15,55 +15,115 @@
 <section aria-labelledby="titulo" class="hero">
   <p class="eyebrow">Estudo de caso · desenvolvimento web</p>
   <h1 id="titulo">EnvioPro</h1>
-  <p class="lead">Da planilha à revisão de uma campanha, sem disparar um único e-mail.</p>
+  <p class="lead">Da planilha ao retorno concluído: revise a campanha, reaja às respostas e acompanhe o que falta.</p>
+  <div class="hero-proof">
+    <p class="eyebrow">O resultado no caso fictício</p>
+    <p><strong>Ana respondeu e entrou na fila de retorno.</strong> Bia se descadastrou e ficou fora da segunda campanha.</p>
+  </div>
+  <div class="tour-actions">
+    <button type="button" class="primary" id="example-tour" aria-describedby="tour-help" disabled>Ver exemplo em 60 segundos</button>
+    <a href="#teste">Fazer o passo a passo</a>
+    <p id="tour-help" class="note">Abre uma campanha fictícia já preenchida. Se preferir, use os passos abaixo.</p>
+  </div>
   <img src="./capa.svg" alt="Ilustração do EnvioPro: uma planilha de contatos ao lado de um rascunho de mensagem." width="1100" height="390">
-  <p class="note"><strong>Demonstração independente.</strong> Usa só exemplos fixos. Não aceita arquivos ou dados reais, não salva contatos e não tem botão de envio.</p>
+  <p class="note"><strong>Demo de navegador.</strong> Usa só exemplos fixos. Não aceita arquivos ou dados reais, não salva contatos e não faz envios.</p>
 </section>
-<section aria-labelledby="teste">
-  <h2 id="teste">Teste em três passos</h2>
+<section class="workspace" aria-labelledby="teste">
+  <div class="workspace-head">
+    <div>
+      <p class="eyebrow">Painel de campanha</p>
+      <h2 id="teste">Simule uma campanha de consórcio</h2>
+      <p>Carregue a lista, escolha <strong>Imóveis</strong> e acompanhe o que acontece depois da primeira campanha.</p>
+    </div>
+    <span class="pill">● Modo simulação</span>
+  </div>
+  <dl class="metrics" aria-label="Resumo da campanha">
+    <div><dt>Contatos válidos</dt><dd id="metric-valid">0</dd></div>
+    <div><dt>Elegíveis agora</dt><dd id="metric-eligible">0</dd></div>
+    <div><dt>Tentativas simuladas</dt><dd id="metric-attempts">0</dd></div>
+    <div><dt>Retornos pendentes</dt><dd id="metric-returns">0</dd></div>
+  </dl>
+  <p id="status" class="feedback" role="status" aria-atomic="true">Aguardando a planilha fictícia.</p>
   <div class="flow">
-    <section class="card" aria-labelledby="carregar">
-      <p class="eyebrow">01 · Amostra</p><h3 id="carregar">Carregue a planilha</h3>
-      <p>Veja o que acontece com dois e-mails válidos, um repetido e um inválido.</p>
-      <button id="importar" class="primary" type="button" aria-controls="validacao revisao" disabled>Carregar planilha fictícia</button>
-      <noscript><p>Ative o JavaScript para experimentar os exemplos.</p></noscript>
+    <section class="card" aria-labelledby="passo1">
+      <p class="eyebrow">01 · Importar</p><h3 id="passo1">Confira a lista</h3>
+      <p>Há repetidos, inválidos e contatos válidos sem autorização. Cada situação tem um efeito diferente.</p>
+      <button type="button" class="primary" id="importar" disabled>Carregar planilha fictícia</button>
+      <div id="validacao" hidden><table><caption class="sr-only">Validação e elegibilidade dos contatos fictícios</caption><thead><tr><th scope="col">Contato</th><th scope="col">Situação</th></tr></thead><tbody id="linhas"></tbody></table></div>
+      <noscript><p>Ative o JavaScript para experimentar.</p></noscript>
     </section>
-    <section class="card" aria-labelledby="conferir">
-      <p class="eyebrow">02 · Filtro</p><h3 id="conferir">Confira a validação</h3>
-      <p id="status" role="status">Aguardando a planilha fictícia.</p>
-      <div id="validacao" hidden>
-        <table><caption class="sr-only">Validação da planilha fictícia</caption>
-          <thead><tr><th scope="col">Contato</th><th scope="col">Status</th></tr></thead>
-          <tbody id="linhas"></tbody>
-        </table>
+    <section class="card" aria-labelledby="passo2">
+      <p class="eyebrow">02 · Revisar</p><h3 id="passo2">Monte a campanha</h3>
+      <p>Escolha o setor e confirme a mensagem antes de qualquer tentativa simulada.</p>
+      <div id="revisao" hidden>
+        <label for="segmento">Interesse em consórcio</label>
+        <select id="segmento"><option>Selecione</option><option>Imóveis</option><option>Veículos</option></select>
+        <p id="elegiveis" class="message"></p>
+        <label for="destinatario">Destinatário da prévia</label>
+        <select id="destinatario" disabled></select><p id="mensagem" class="message"></p>
+        <button type="button" class="primary" id="revisar" disabled>Confirmar revisão</button><button type="button" id="simular" disabled>Simular campanha</button>
       </div>
     </section>
-    <section class="card" aria-labelledby="visualizar">
-      <p class="eyebrow">03 · Revisão</p><h3 id="visualizar">Compare as prévias</h3>
-      <p>O nome muda conforme o destinatário. Contatos descartados não entram na lista.</p>
-      <div id="revisao" hidden>
-        <label for="destinatario">Destinatário fictício</label>
-        <select id="destinatario"></select>
-        <p id="mensagem" class="message" role="status"></p>
-        <button id="reiniciar" type="button">Reiniciar demo</button>
+    <section class="card" aria-labelledby="passo3">
+      <p class="eyebrow">03 · Acompanhar</p><h3 id="passo3">Trate os retornos</h3>
+      <p>Uma resposta útil vira trabalho para o vendedor. Uma resposta automática não.</p>
+      <div id="atencao" hidden>
+        <div class="step-actions">
+          <button type="button" id="respostas" disabled>Simular resposta útil e automática</button>
+          <button type="button" id="descadastro" disabled>Simular descadastro de Bia</button>
+          <button type="button" id="segunda" disabled>Revisar e simular segunda campanha</button>
+        </div>
+        <div class="queue">
+          <h4>Fila de atenção</h4><p id="fila">Nenhum retorno pendente.</p><p id="concluidos" class="note">Nenhum retorno concluído.</p>
+          <button type="button" id="concluir-retorno" disabled>Concluir retorno de Ana</button>
+          <button type="button" id="reabrir-retorno" disabled>Reabrir retorno de Ana</button>
+        </div>
       </div>
     </section>
   </div>
+  <section id="campaign-explainer" class="campaign-explainer" aria-labelledby="campaign-explainer-title" hidden>
+    <h3 id="campaign-explainer-title" tabindex="-1">Por que cada contato teve um resultado?</h3>
+    <dl>
+      <div><dt>Ana · retorno</dt><dd id="reason-ana"></dd></div>
+      <div><dt>Bia · histórico e autorização</dt><dd id="reason-bia"></dd></div>
+      <div><dt>Caio · fora da campanha</dt><dd>E-mail válido, mas sem autorização fictícia. Fica fora de qualquer tentativa desta simulação.</dd></div>
+    </dl>
+    <p class="history-jump"><a href="#campaign-history">Conferir as tentativas no histórico</a></p>
+  </section>
+  <div class="history">
+    <div><h3 id="campaign-history" tabindex="-1">Histórico fictício</h3><p>Cada ação fica registrada nesta sessão. Reiniciar limpa toda a simulação.</p></div>
+    <ol id="eventos"></ol>
+  </div>
+  <button id="reiniciar" type="button" hidden>Reiniciar demo</button>
 </section>
 <section class="about" aria-labelledby="projeto">
-  <p class="eyebrow">Por trás do projeto</p><h2 id="projeto">Da lista ao próximo retorno</h2>
-  <p>O EnvioPro nasceu quando um amigo que vende consórcios contou que precisava preparar campanhas por e-mail sem revisar a lista toda à mão. Desenvolvi o projeto para validar os contatos antes de montar a campanha e acompanhar quem precisa de retorno depois da conversa.</p>
-  <h3>Como as peças se encaixam</h3>
-  <ol>
-    <li><strong>Planilha → revisão:</strong> React e TypeScript apresentam os contatos e a prévia por destinatário. O app web usa ExcelJS para ler arquivos e Drizzle com Cloudflare D1 para rascunhos.</li>
-    <li><strong>Histórico → retorno:</strong> o protótipo em Python e SQLite importa contatos e registra campanhas e retornos. A etapa da negociação é separada da data de retorno: duas pessoas na mesma etapa podem precisar de atenção em dias diferentes.</li>
-    <li><strong>Campanha → resposta → fila:</strong> a integração completa é o próximo passo. A simulação usa dados fictícios; o protótipo e o app web não compartilham o mesmo banco.</li>
-  </ol>
+  <p class="eyebrow">Por trás do projeto</p><h2 id="projeto">O que o código precisa garantir?</h2>
+  <p>O EnvioPro nasceu de uma conversa com um amigo que vende consórcios. O problema ia além de montar o e-mail: ele precisava conferir a lista e saber para quem voltar depois. A demo mostra essas decisões com uma campanha fictícia.</p>
+  <div class="evidence">
+    <article>
+      <h3>Python · transformar a planilha</h3>
+      <p>O importador original lê CSV e XLSX e normaliza os nomes das colunas. No cenário CSV, ele encontra 4 e-mails válidos, 1 repetido e 1 inválido. E-mail válido não significa autorização.</p>
+    </article>
+    <article>
+      <h3>SQLite · proteger as regras</h3>
+      <p>Uma tentativa é única por campanha e contato. Ao reexecutar a mesma campanha, o banco não cria outra tentativa para a mesma pessoa.</p>
+      <pre><code>PRIMARY KEY (campanha_id, contato_id)</code></pre>
+    </article>
+    <article>
+      <h3>Interface · mostrar a próxima ação</h3>
+      <p>Na prévia, o vendedor distingue resposta útil, mensagem automática e descadastro. Pode concluir ou reabrir um retorno de exemplo. O painel deixa claro o que ainda precisa de atenção.</p>
+    </article>
+  </div>
+  <details><summary>O que roda nesta página e o que roda separado?</summary>
+    <p><strong>Aqui:</strong> o JavaScript simula tudo com exemplos fixos no navegador. Concluir ou reabrir um retorno só muda o estado desta demonstração. Nada é enviado ou salvo.</p>
+    <p><strong>No piloto local:</strong> Python lê a planilha e aplica as regras; SQLite guarda tentativas, bloqueios e retornos. O painel do piloto usa a API local e mantém o histórico após recarregar. Ele não usa o banco do aplicativo privado.</p>
+  </details>
+  <p><a class="jump-code" href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/tree/main/exemplos/enviopro">Ver código e rodar o piloto Python + SQLite</a></p>
   <h3>Roadmap</h3>
   <ul>
-    <li><strong>Entregue:</strong> demo pública com validação e comparação de prévias, sem envio de e-mails.</li>
-    <li><strong>Em desenvolvimento:</strong> conectar respostas simuladas à fila de retornos. A importação e a fila já têm protótipos testados separadamente.</li>
-    <li><strong>Proposto:</strong> validar um piloto de envio com contatos autorizados e opção de descadastro.</li>
+    <li><strong>Entregue:</strong> demo interativa no navegador e piloto local com Python/SQLite, ambos com dados fictícios e sem envios.</li>
+    <li><strong>Em desenvolvimento:</strong> protótipo privado do aplicativo, ainda separado do piloto de portfólio.</li>
+    <li><strong>Proposto:</strong> conectar essas etapas ao aplicativo privado e homologar um piloto só com contatos autorizados e descadastro.</li>
   </ul>
 </section>
 </main>

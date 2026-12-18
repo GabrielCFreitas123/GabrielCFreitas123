@@ -12,9 +12,9 @@ Estudo Sistemas de Informação no Mackenzie e faço estágio de TI na PRODAM, o
 
 - **Problema:** um amigo que trabalha com consórcios queria preparar campanhas sem revisar cada contato manualmente nem perder o próximo retorno.
 - **Minha parte:** comecei o EnvioPro como projeto individual. Desenvolvi a importação e a revisão de contatos na interface React/TypeScript. No protótipo Python/SQLite, trabalhei com o histórico de contatos e retornos.
-- **Prova:** na demo, uma lista fictícia tem dois contatos válidos, um repetido e um inválido. O filtro evita que as duas últimas linhas entrem na prévia. A demo não faz envios; o código do aplicativo continua privado.
+- **Prova:** no caso fictício, Ana respondeu e entrou na fila. Bia se descadastrou e ficou fora da segunda campanha. No piloto local, Python e SQLite guardam as decisões e o histórico continua depois de recarregar a página. Nenhuma versão de portfólio faz envios; o aplicativo original é privado.
 
-[**Testar a demo e ver o fluxo →**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
+[**Testar a demo em 60 segundos →**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [Código e piloto local](exemplos/enviopro/)
 
 ## 02 · Lagarta | ConectaDoação
 
