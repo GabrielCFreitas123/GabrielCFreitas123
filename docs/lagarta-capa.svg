@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">ConectaDoação | Doe o que você não usa</title><desc id="descricao">Guia de doação em São Paulo. Escolha os itens, consulte os pontos e planeje a entrega.</desc>
+<defs><linearGradient id="fundo" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#152f29"/><stop offset="1" stop-color="#235446"/></linearGradient><pattern id="malha" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d4ede0" opacity=".24"/></pattern></defs>
+<rect width="1280" height="520" rx="30" fill="url(#fundo)"/><path d="M760 0H1250Q1280 0 1280 30V490Q1280 520 1250 520H760Z" fill="url(#malha)"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<rect x="62" y="52" width="225" height="34" rx="17" fill="#b5e9cb"/>
+<text x="79" y="74" fill="#153d31" font-size="14" font-weight="700" letter-spacing="2">PROJETO EXTENSIONISTA</text>
+<text x="60" y="170" fill="#f9fff9" font-size="65" font-weight="750" letter-spacing="-3">ConectaDoação</text>
+<text x="64" y="235" fill="#b6efc9" font-size="33" font-weight="650">Doe o que você não usa.</text>
+<text x="64" y="279" fill="#b6efc9" font-size="33" font-weight="650">Ajude quem precisa.</text>
+<text x="65" y="339" fill="#e1efe4" font-size="20">Roupas, alimentos, livros e brinquedos:</text>
+<text x="65" y="369" fill="#e1efe4" font-size="20">da escolha dos itens à rota para a entrega.</text>
+<path d="M64 420H620" stroke="#76a28e" opacity=".55"/>
+<text x="64" y="458" fill="#d5e9dc" font-size="15" font-weight="650" letter-spacing="2">SÃO PAULO, SP  ·  GUIA DE DOAÇÃO</text>
+<rect x="709" y="57" width="511" height="403" fill="#f3f8ed" rx="27"/>
+<text x="739" y="106" fill="#246147" font-size="14" font-weight="750" letter-spacing="2">COMO FUNCIONA</text>
+<path d="M766 175V378" stroke="#86ab93" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="#e2f1df"><rect x="802" y="127" width="384" height="84" rx="15"/><rect x="802" y="228" width="384" height="84" rx="15"/><rect x="802" y="329" width="384" height="84" rx="15"/></g>
+<g fill="#25734c"><circle cx="767" cy="169" r="22"/><circle cx="767" cy="270" r="22"/><circle cx="767" cy="371" r="22"/></g>
+<g fill="#fff" font-size="15" font-weight="750" text-anchor="middle"><text x="767" y="175">01</text><text x="767" y="276">02</text><text x="767" y="377">03</text></g>
+<g fill="#153d31" font-size="21" font-weight="750"><text x="822" y="162">Escolha os itens</text><text x="822" y="263">Encontre um ponto</text><text x="822" y="364">Planeje a entrega</text></g>
+<g fill="#39614f" font-size="16"><text x="822" y="188">Monte sua cesta de doação.</text><text x="822" y="289">Consulte as opções compatíveis.</text><text x="822" y="390">Abra a rota quando for entregar.</text></g>
+</g></svg>

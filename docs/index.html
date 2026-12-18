@@ -2,8 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfólio de Gabriel Freitas: Sistemas de Informação, desenvolvimento web e automação.">
-<title>Gabriel Freitas | Portfólio de TI</title>
+<meta name="description" content="Portfólio de Gabriel Freitas: Portfólio de Gabriel Freitas, estudante de Sistemas de Informação: veja as demos do EnvioPro e do Lagarta.">
+<title>Gabriel Freitas | Projetos web e automação</title>
 <style>
 :root{color-scheme:light;--bg:#f4f7f5;--ink:#102521;--sub:#45645c;--green:#146653;--line:#cfdbd5;--card:#fff;--soft:#e0eee8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:var(--green);text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:3px solid #b66c25;outline-offset:3px}
@@ -14,14 +14,34 @@ article,.demo{border:1px solid var(--line);background:var(--card);border-radius:
 .demo{scroll-margin-top:1rem}.label{font-weight:750;margin:1.2rem 0 .4rem}.category-list{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1rem}button{cursor:pointer;background:white;color:var(--ink);border:1px solid #aabdb5;border-radius:.55rem;padding:.58rem .85rem;font:inherit;font-weight:660}button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
 .results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.location{background:var(--bg);border-radius:.7rem;padding:1rem;border:1px solid var(--line)}.location p{font-size:.95rem}.location div{display:flex;flex-wrap:wrap;gap:.55rem 1rem}.location a{font-size:.9rem;font-weight:700}.note{margin-top:1rem;font-size:.91rem}footer{padding:1rem 0 2rem;color:var(--sub)}@media(max-width:670px){.projects,.results{grid-template-columns:1fr}header .wrap{flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}}
 .envio-card{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:1.2rem;scroll-margin-top:1rem}.envio-card img{width:100%;height:auto;display:block;border-radius:.7rem}.envio-card .note{margin:0;color:var(--sub)}@media(max-width:670px){.envio-card{grid-template-columns:1fr}}
+.opening{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3rem);margin:0 0 2.4rem}
+.opening .intro{margin:0 0 .65rem}.career{color:var(--sub);margin-bottom:0}
+.opening .primary{display:inline-flex;align-items:center;min-height:44px}
+.quick-proof{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:.85rem;background:#eaf4ef;padding:1rem}
+.quick-proof strong{display:block;margin-top:.55rem}.quick-proof p:not(.eyebrow){color:var(--sub);margin:0}
+#lagarta-title{scroll-margin-top:1rem}
+@media(max-width:670px){.opening{grid-template-columns:1fr}.opening h1{font-size:clamp(2.4rem,8vw,3.6rem)}.opening .intro{font-size:1.04rem}.opening .project-actions{gap:.45rem .85rem}.quick-proof{padding:.85rem}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><strong>Gabriel Freitas</strong><a href="https://github.com/GabrielCFreitas123">Perfil no GitHub</a></div></header>
 <main><div class="wrap">
-<p class="eyebrow">Sistemas de Informação</p>
-<h1>Gabriel Freitas</h1>
-<p class="intro">Estudo Sistemas de Informação no Mackenzie e faço estágio em TI na PRODAM. Transformo rotinas manuais em projetos web e busco um estágio para explorar desenvolvimento, análise de sistemas e automação.</p>
+<section class="opening" aria-labelledby="profile-title">
+  <div>
+    <p class="eyebrow">Sistemas de Informação · Mackenzie</p>
+    <h1 id="profile-title">Gabriel Freitas</h1>
+    <p class="intro">Construo ferramentas web para organizar processos reais. Na PRODAM, atuo com suporte técnico, organização de dados operacionais e testes de sistemas.</p>
+    <p class="career">Busco estágio em <strong>desenvolvimento, análise de sistemas ou automação</strong>.</p>
+    <div class="project-actions"><a class="primary" href="./enviopro/">Ver o EnvioPro em 60 segundos</a><a href="#lagarta-title">Conhecer o Lagarta</a></div>
+  </div>
+  <aside class="quick-proof" aria-label="O que dá para conferir">
+    <p class="eyebrow">Dois projetos para testar</p>
+    <strong>EnvioPro</strong>
+    <p>Uma resposta vira retorno. Um descadastro bloqueia a próxima campanha.</p>
+    <strong>Lagarta</strong>
+    <p>Escolha o que quer doar e veja os pontos compatíveis.</p>
+  </aside>
+</section>
 <div class="projects" aria-label="Projetos em destaque">
 <article id="enviopro" class="envio-card">
   <div>
@@ -30,7 +50,7 @@ article,.demo{border:1px solid var(--line);background:var(--card);border-radius:
     <p><strong>Problema:</strong> preparar campanhas a partir de planilhas sem repetir contatos nem perder retornos.</p>
     <p><strong>Minha parte:</strong> criei a ferramenta a partir de uma conversa com um vendedor de consórcios. A interface revisa a lista; o protótipo em Python e SQLite organiza o histórico de contatos e retornos.</p>
     <p><strong>Prova:</strong> no caso fictício, Ana respondeu e entrou na fila. Bia se descadastrou e ficou fora da segunda campanha. No piloto local em Python e SQLite, o histórico sobrevive a recarregar a página.</p>
-    <div class="project-actions"><a class="primary" href="./enviopro/">Testar a demo do EnvioPro</a><a href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/tree/main/exemplos/enviopro">Código e piloto local</a><span class="note">Dados fictícios · sem envio</span></div>
+    <div class="project-actions"><a class="primary" href="./enviopro/">Testar a demo em 60 segundos</a><a href="https://github.com/GabrielCFreitas123/GabrielCFreitas123/tree/main/exemplos/enviopro">Código e piloto Python/SQLite</a><span class="note">Dados fictícios · sem envio</span></div>
   </div>
   <img src="./enviopro/capa.svg" width="1100" height="390" alt="Ilustração do EnvioPro: da planilha ao rascunho.">
 </article>
@@ -39,12 +59,11 @@ article,.demo{border:1px solid var(--line);background:var(--card);border-radius:
     <p class="eyebrow">02 · Projeto extensionista</p>
     <h2 id="lagarta-title">Lagarta <span class="note">· ConectaDoação</span></h2>
     <p><strong>Problema:</strong> encontrar onde entregar roupas, alimentos, livros e brinquedos em São Paulo.</p>
-    <p><strong>Minha parte:</strong> fiz a entrega individual em Next.js e React, com filtros e links para localizar pontos de doação.</p>
-  </div>
-  <div>
-    <p><strong>Prova:</strong> teste o filtro por categoria aqui mesmo ou abra o repositório para ver a aplicação e os testes.</p>
+    <p><strong>Minha parte:</strong> fiz a entrega individual do projeto extensionista. A versão em Next.js e React reúne filtros, cesta de itens e links de rota.</p>
+    <p><strong>Prova:</strong> teste o filtro por categoria aqui mesmo. No código, há testes para a cesta e para escolher o ponto de entrega mesmo quando a busca de endereço falha.</p>
     <div class="project-actions"><a class="primary" href="#demo">Testar o filtro de doações</a><a href="https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao">Ver código no GitHub</a></div>
   </div>
+  <img src="./lagarta-capa.svg" width="1280" height="520" loading="lazy" alt="Capa do Lagarta: escolha itens, consulte pontos de doação e planeje a entrega.">
 </article>
 </div>
 <section id="demo" class="demo" aria-labelledby="demo-title">
