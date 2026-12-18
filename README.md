@@ -10,10 +10,10 @@ No estágio, atuo com suporte e testes de sistemas. Nos meus projetos, gosto de 
 
 ### Projetos em destaque
 
-<a href="https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/"><img src="assets/card-enviopro-terminal.svg" width="365" alt="EnvioPro: demo de campanhas e retornos com dados fictícios, sem envio"></a>
+<a href="https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/app/"><img src="assets/card-enviopro-terminal.svg" width="365" alt="EnvioPro: demo de campanhas e retornos com dados fictícios, sem envio"></a>
 <a href="https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo"><img src="assets/card-lagarta-terminal.svg" width="365" alt="Lagarta ConectaDoação: demo do filtro de pontos de doação em São Paulo"></a>
 
-**EnvioPro:** [demo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [código do piloto](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)
+**EnvioPro:** [abrir o app](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/app/) · [demo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [código React e piloto Python](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)
 
 **Lagarta:** [testar filtro](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo) · [código do projeto](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao)
 
