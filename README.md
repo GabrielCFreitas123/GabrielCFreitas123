@@ -1,4 +1,4 @@
-# Gabriel Freitas
+<img src="assets/perfil-terminal.svg" width="780" alt="Gabriel Freitas. Sistemas de Informação no Mackenzie, estágio de TI na PRODAM. Projetos: EnvioPro e Lagarta.">
 
 **Sistemas de Informação no Mackenzie · Estágio de TI na PRODAM**
 
