@@ -8,8 +8,11 @@ No estágio, atuo com suporte e testes de sistemas. Nos meus projetos, gosto de 
 
 ### Projetos em destaque
 
-**[EnvioPro](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)** · Uma resposta vira tarefa de retorno. Um descadastro bloqueia a próxima campanha. Piloto local em Python e SQLite, com dados fictícios e sem envio real. [Ver demo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/)
+<a href="https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/"><img src="assets/card-enviopro-terminal.svg" width="365" alt="EnvioPro: demo de campanhas e retornos com dados fictícios, sem envio"></a>
+<a href="https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo"><img src="assets/card-lagarta-terminal.svg" width="365" alt="Lagarta ConectaDoação: demo do filtro de pontos de doação em São Paulo"></a>
 
-**[Lagarta · ConectaDoação](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao)** · Filtro de pontos de doação em São Paulo. Entrega individual de extensão em desenvolvimento web. [Testar filtro](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo)
+**EnvioPro:** [demo em 60 segundos](https://gabrielcfreitas123.github.io/GabrielCFreitas123/enviopro/) · [código do piloto](https://github.com/GabrielCFreitas123/EnvioPro-Piloto)
+
+**Lagarta:** [testar filtro](https://gabrielcfreitas123.github.io/GabrielCFreitas123/#demo) · [código do projeto](https://github.com/GabrielCFreitas123/projeto-lagarta-conectadoacao)
 
 [**Abrir portfólio completo ↗**](https://gabrielcfreitas123.github.io/GabrielCFreitas123/)

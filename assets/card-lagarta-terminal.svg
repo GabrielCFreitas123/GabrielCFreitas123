@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 371 98" width="371" height="98" role="img" aria-labelledby="t d">
+<title id="t">Lagarta · ConectaDoação</title><desc id="d">Encontre onde doar em São Paulo. PROJETO WEB · NEXT.JS E REACT.</desc>
+<defs><linearGradient id="card-bg" x2="1" y2="1"><stop stop-color="#081826"/><stop offset="1" stop-color="#114149"/></linearGradient><pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#79cab9" opacity=".23"/></pattern></defs>
+<rect x="1" y="1" width="369" height="96" rx="13" fill="url(#card-bg)" stroke="#439486" stroke-width="2"/><rect x="302" y="8" width="58" height="82" rx="8" fill="url(#grain)"/>
+<rect x="18" y="18" width="54" height="56" rx="10" fill="#143743" stroke="#3d786f"/><g fill="none" stroke="#88f2dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M45 58S28 48 28 38c0-9 11-13 17-5 6-8 17-4 17 5 0 10-17 20-17 20Z"/><path d="M58 27c1-6 7-8 11-7 0 5-3 9-8 10"/></g>
+<g font-family="system-ui,Segoe UI,sans-serif"><text x="88" y="32" font-size="21" font-weight="800" fill="#f0fffd">Lagarta · ConectaDoação</text>
+<text x="88" y="54" font-size="13.5" fill="#d7eced">Encontre onde doar em São Paulo</text>
+<text x="88" y="75" font-size="11.5" font-weight="750" fill="#9bf2dc">PROJETO WEB · NEXT.JS E REACT</text>
+<path d="M339 26h12v12m0-12-13 13" fill="none" stroke="#a0f4de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
